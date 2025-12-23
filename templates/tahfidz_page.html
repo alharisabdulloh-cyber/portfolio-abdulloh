@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Detail Projects | Abdulloh</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    
+    <style>
+        .detail-section {
+            padding: 150px 0 80px;
+            min-height: 100vh;
+            color: #fff;
+            background: #1f242d;
+        }
+       
+        .detail-section h1 {
+            font-size: 3em;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #7cf03d; /* Warna hijau */
+        }
+        
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+    <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
+        
+        <a href="{{ url_for('home') }}" class="logo">Portfolio.</a>
+
+        <ul class="nav-links">
+            <li><a href="{{ url_for('home') }}#home">Home</a></li>
+            <li><a href="{{ url_for('home') }}#about">About</a></li>
+            <li class="active"><a href="{{ url_for('home') }}#project">Project</a></li> 
+            <li><a href="{{ url_for('home') }}#contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+    
+    <section class="detail-section">
+        <div class="container">
+            <h1>Tahfidz Page</h1>
+            <p>Dihalaman ini, kita akan menemukan beberapa tugas dari Tahfidz, yaitu Video dan Thumbnail.</p>
+            
+            <div class="service-cards-container"> 
+                
+                <div class="service-card inggris" style="height: auto; text-align: left;">
+                    <div class="icon-wrapper"><i class="fas fa-language"></i></div> 
+                    
+                    <h3 class="card-title">Project 1: <br> Video ujian</h3>
+                    
+                    <p class="card-description"><strong>Membuat video ujian tahfidz</strong> Juz 26 </p>
+                    <p class="card-description">disitu aku membuat video ujian Tahfidz juz 26 sebagai dokumentasi ujian ku.</p>
+                    
+                    <div class="link-wrapper">
+                        <a href="https://drive.google.com/file/d/1SrXzzWNNvb7_8iC7KUEYpXmXytqUX9z3/view?usp=drive_link" target="_blank" class="btn detail-btn">Preview</a>
+                    </div>
+                </div>
+
+                 <div class="service-card inggris" style="height: auto; text-align: left;">
+                    <div class="icon-wrapper"><i class="fas fa-language"></i></div> 
+                    
+                    <h3 class="card-title">Project 2: <br> Thumbnail</h3>
+                    
+                    <p class="card-description"><strong>Thumbnail </strong> Ujian tahfidz juz 26</p>
+                    <p class="card-description">aku membuatnya di figma, dengan apa yang sudqah saya pelajari.</p>                    
+                    <div class="link-wrapper">
+                        <a href="https://drive.google.com/file/d/1xizkiGqW0N4IAk7_98YK_34a6ovsn07G/view?usp=drive_link" target="_blank" class="btn detail-btn">Preview</a>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="{{ url_for('home') }}#project" class="btn contact-btn"><i class="fas fa-arrow-left"></i> Kembali ke Portfolio</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact-detail" class="footer-section">
+        <div class="container"> 
+            <header class="service-header">
+                <h2>Contact <span>Me</span></h2> 
+                <p class="description-text">Hubungi saya melalui detail di bawah atau kirimkan pesan langsung melalui formulir ini.</p>
+            </header>
+            
+            <form action="#" method="POST" class="contact-form">
+                <div class="input-group">
+                    <input type="text" placeholder="Name" required>
+                    <textarea placeholder="Message" required></textarea>
+                </div>
+                <button type="submit" class="btn contact-btn">Contact us</button>
+            </form>
+            </div>
+
+            <div class="sci-footer">
+                <a href="https://github.com/alharisabdulloh-cyber" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/abdulloh-al-5651a62a5" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://wa.me/6285866028425" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="footer-bottom-line"></div>
+            <p class="copyright-text">© 2025 Abdulloh. All Rights Reserved.</p>
+        </div>
+    </section>
+</body>
+</html>

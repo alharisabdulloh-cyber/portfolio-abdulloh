@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Abdulloh</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
+            <a href="#home" class="logo">Portfolio.</a>
+
+            <ul class="nav-links">
+                <li class="active"><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#project">Project</a></li> 
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="home">
+        <div class="bars-animation">
+            <span class="bar" style="--i:1;"></span>
+            <span class="bar" style="--i:2;"></span>
+            <span class="bar" style="--i:3;"></span>
+            <span class="bar" style="--i:4;"></span>
+            <span class="bar" style="--i:5;"></span>
+        </div>
+        <div class="container home-content-wrapper"> 
+            <div class="home-info">
+                <h3>Hello, I'm</h3>
+                <h1>Abdulloh</h1>
+                <h2>I'm a <span class="text-animate">
+                    <span style="--i:1;">Frontend Developer</span>
+                    <span style="--i:2;">Designer</span>
+                    <span style="--i:3;">Freelancer</span>
+                </span></h2>
+                <p>
+                    I am a 12th grade student at IT HSI Boarding School. We are currently learning HTML and CSS, and this portfolio reflects the skills I have developed in my 12th grade class.
+                </p>
+
+                <div class="btn-sci">
+                    <a href="#" class="btn">Download CV</a>
+                    <div class="sci">
+                        <a href="https://github.com/alharisabdulloh-cyber" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/abdulloh-al-5651a62a5" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://wa.me/6285866028425" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="home-img">
+                <div class="img-box">
+                    <div class="img-item">
+                        <img src="{{ url_for('static', filename='img/pp.png') }}" alt="Foto Profil Abdulloh" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container"> 
+            <div class="hero-img">
+                <div class="frame-outer">
+                    <div class="card">
+                        <img src="{{ url_for('static', filename='img/pp.png') }}" alt="Foto About" />
+                    </div>
+                </div>
+            </div>
+            <div class="about">
+                <h2>About <span>Me</span></h2>
+                <p>
+                    Saya adalah Abdulloh, seorang pemuda dari Karawang, anak sulung dari delapan bersaudara. Saya berusia 19 tahun, lahir pada 8 September 2006. Saat ini, saya menempuh pendidikan di SMA IT HSI Boarding School.
+                </p>
+                <p>
+                    Meskipun awalnya bercita-cita menjadi ulama, ambisi itu berkembang. Sekarang, tujuan saya adalah menjadi seorang **pengusaha sukses** yang memiliki pemahaman agama yang kuat. Dengan ini, saya berharap dapat meraih kekayaan material sekaligus kekayaan ilmu agama.
+                </p>
+                <a class="btn" href="#contact">Contact me</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="project" class="project-section">
+        <div class="container"> 
+            <header class="service-header">
+                <h2>My <span>Project</span></h2> 
+                <p class="description-text">
+                    Berikut adalah beberapa proyek utama yang sudah saya kerjakan, dikelompokkan berdasarkan mata pelajaran.
+                </p>
+            </header>
+            
+            <div class="project-filter-nav">
+                <a href="#" class="filter-btn active-filter" data-filter="all">Semua </a>
+                <a href="#" class="filter-btn" data-filter="agile">Agile </a>
+                <a href="#" class="filter-btn" data-filter="it">IT </a>
+                <a href="#" class="filter-btn" data-filter="tahfidz">Tahfidz </a>
+                <a href="#" class="filter-btn" data-filter="inggris">B.Inggris </a>
+                <a href="#" class="filter-btn" data-filter="other">Other </a>
+            </div>
+            <div class="service-cards-container">
+                <div class="service-card agile"> 
+                    <div class="icon-wrapper"><i class="fas fa-check-circle"></i></div>
+                    <h3 class="card-title">Agile <br> Project 1</h3>
+                    <p class="card-description">dengan 1 moderator dan 6 orang nara sumber, kami menjelaskan tetang univ terbaik di setiap negara.</p>
+                    <a href="{{ url_for('agile_page') }}" class="detail-btn">View Detail</a>
+                </div>
+                <div class="service-card agile"> 
+                    <div class="icon-wrapper"><i class="fas fa-check-circle"></i></div>
+                    <h3 class="card-title">Agile <br> Project 2</h3>
+                    <p class="card-description">Kami membuat sebuah artikel yang berjudul "cara belajar yang baik" kami mendapatkan teori tersebut dari pelajaran yang kami pelajari, dan dari riset dari berbagai sumber.</p>
+                    <a href="{{ url_for('agile_page') }}" class="detail-btn">View Detail</a>
+                </div>
+                <div class="service-card agile"> 
+                    <div class="icon-wrapper"><i class="fas fa-check-circle"></i></div>
+                    <h3 class="card-title">Agile <br> Project 3</h3>
+                    <p class="card-description">video ini adalah bentuk penerapan dan aplikasi dari ilmu yang sudah kami pelajari, dan sudah kami jadikan sebagai artikel, dan ini lah gambarannya.</p>
+                    <a href="{{ url_for('agile_page') }}" class="detail-btn">View Detail</a>
+                </div>
+
+                <div class="service-card it"> 
+                    <div class="icon-wrapper"><i class="fas fa-desktop"></i></div>
+                    <h3 class="card-title">IT <br> Aplikasi Kasir Cerdas</h3>
+                    <p class="card-description">disini tugas pertama saya yaitu membuat aplikais kasir cerdas, menggunakan python.</p>
+                    <a href="{{ url_for('it_page') }}" class="detail-btn">View Detail</a> 
+                </div>
+                <div class="service-card it">
+                    <div class="icon-wrapper"><i class="fas fa-desktop"></i></div>
+                    <h3 class="card-title">IT <br> Data Siswa</h3>
+                    <p class="card-description">disini tugas kedua ku, membuat aplikasi data siswa yang menggunakan python.</p>
+                    <a href="{{ url_for('it_page') }}" class="detail-btn">View Detail</a> 
+                </div>
+                <div class="service-card it">
+                    <div class="icon-wrapper"><i class="fas fa-desktop"></i></div>
+                    <h3 class="card-title">IT <br> DevBeats</h3>
+                    <p class="card-description">disini tugas ketiga aku, aku mengerjakan landing page DevBeats, menggunaka HTML dan CSS.</p>
+                    <a href="{{ url_for('it_page') }}" class="detail-btn">View Detail</a> 
+                </div>
+                <div class="service-card it"> 
+                    <div class="icon-wrapper"><i class="fas fa-desktop"></i></div>
+                    <h3 class="card-title">IT <br> Buku Tamu</h3>
+                    <p class="card-description">ini tugas ke empat saya, disini aku membuat aplikasi buku tamu, aku membuatnya dengan HTML CSS.</p>
+                    <a href="{{ url_for('it_page') }}" class="detail-btn">View Detail</a> 
+                </div>
+                <div class="service-card it">
+                    <div class="icon-wrapper"><i class="fas fa-desktop"></i></div>
+                    <h3 class="card-title">IT <br> Fauxica</h3>
+                    <p class="card-description">ini tugas kelima saya, yang membuat Landing Page Fauxica, menggunakan HTML CSS.</p>
+                    <a href="{{ url_for('it_page') }}" class="detail-btn">View Detail</a> 
+                </div>
+
+                <div class="service-card tahfidz">
+                    <div class="icon-wrapper"><i class="fas fa-book-reader"></i></div>
+                    <h3 class="card-title">Tahfidz <br> Video Tahfidz</h3>
+                    <p class="card-description">berisi video ujian saya dan berupa dokumentasi setoran saya juz 26.</p>
+                    <a href="{{ url_for('tahfidz_page') }}" class="detail-btn">View Detail</a> 
+                </div>
+                <div class="service-card tahfidz">
+                    <div class="icon-wrapper"><i class="fas fa-book-reader"></i></div>
+                    <h3 class="card-title">Tahfidz <br> Thumbnail</h3>
+                    <p class="card-description">Thumbnail yang saya buat di Figma, merupakan Thumbnail untuk video ujian Tahfidz saya.</p>
+                    <a href="{{ url_for('tahfidz_page') }}" class="detail-btn">View Detail</a> 
+                </div>
+
+                <div class="service-card inggris"> 
+                    <div class="icon-wrapper"><i class="fas fa-language"></i></div>
+                    <h3 class="card-title">B.Inggris <br> Project 1</h3>
+                    <p class="card-description">Disini saya membuat video yang membahas tentang kuliah diluar negri.</p>
+                    <a href="{{ url_for('inggris_page') }}" class="detail-btn">View Detail</a>
+                </div>
+
+                <div class="service-card other">
+                    <div class="icon-wrapper"><i class="fas fa-palette"></i></div>
+                    <h3 class="card-title">Other <br> HSI Akademik</h3>
+                    <p class="card-description">Berisi tentang buah dari keimanan kita kepada para nabi dan rosul.</p>
+                    <a href="{{ url_for('other_page') }}" class="detail-btn">View Detail</a> 
+                </div>
+                <div class="service-card other"> 
+                    <div class="icon-wrapper"><i class="fas fa-palette"></i></div>
+                    <h3 class="card-title">Other <br> HSI Akademik</h3>
+                    <p class="card-description">Disini kita membahas, seputar Jenis Air, Jenis najis, dan masih banyak lagi.</p>
+                    <a href="{{ url_for('other_page') }}" class="detail-btn">View Detail</a> 
+                </div>
+                <div class="service-card other">
+                    <div class="icon-wrapper"><i class="fas fa-palette"></i></div>
+                    <h3 class="card-title">Other <br> HSI Akademik</h3>
+                    <p class="card-description">Berisi tentang Larangan bid'ah, ancamannya, akibatnya, dan masih banyak hal lainnya.</p>
+                    <a href="{{ url_for('other_page') }}" class="detail-btn">View Detail</a> 
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="footer-section">
+        <div class="container"> 
+            <header class="service-header">
+                <h2>Contact <span>Me</span></h2> 
+                <p class="description-text">Hubungi saya melalui detail di bawah atau kirimkan pesan langsung melalui formulir ini.</p>
+            </header>
+            
+                <form action="#" method="POST" class="contact-form">
+                    <div class="input-group">
+                        <input type="text" placeholder="Name" required>
+                        <textarea placeholder="Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn contact-btn">Contact us</button>
+                </form>
+            </div>
+
+            <div class="sci-footer">
+                <a href="https://github.com/alharisabdulloh-cyber" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/abdulloh-al-5651a62a5" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://wa.me/6285866028425" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="footer-bottom-line"></div>
+            <p class="copyright-text">© 2025 Abdulloh. All Rights Reserved.</p>
+            
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const serviceCards = document.querySelectorAll('.service-card');
+
+            filterButtons.forEach(button => {
+                button.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    
+                    const filterValue = e.target.getAttribute('data-filter');
+
+                    
+                    filterButtons.forEach(btn => btn.classList.remove('active-filter'));
+                    e.target.classList.add('active-filter');
+
+                   
+                    serviceCards.forEach(card => {
+                        
+                        card.style.display = 'block'; 
+                        
+                        if (filterValue === 'all') {
+                            
+                            card.style.display = 'block';
+                        } else if (!card.classList.contains(filterValue)) {
+
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+    </body>
+</html>

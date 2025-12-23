@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Detail Projects | Abdulloh</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    
+    <style>
+        .detail-section {
+            padding: 150px 0 80px;
+            min-height: 100vh;
+            color: #fff;
+            background: #1f242d;
+        }
+       
+        .detail-section h1 {
+            font-size: 3em;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #7cf03d; /* Warna hijau */
+        }
+
+        .link-wrapper {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-top: 15px;
+        }
+
+        .link-wrapper .btn {
+            width: 100% !important;
+            display: inline-flex !important;
+            justify-content: center;
+            align-items: center;
+            white-space: nowrap;
+        }
+
+        /* kalau cuma 1 tombol */
+        .link-wrapper .btn:only-child {
+            grid-column: span 2;
+        }
+
+        /* mobile */
+        @media (max-width: 480px) {
+            .link-wrapper {
+                grid-template-columns: 1fr;
+            }
+
+            .link-wrapper .btn:only-child {
+                grid-column: span 1;
+            }
+        }
+
+        
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+    <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
+        
+        <a href="{{ url_for('home') }}" class="logo">Portfolio.</a>
+
+        <ul class="nav-links">
+            <li><a href="{{ url_for('home') }}#home">Home</a></li>
+            <li><a href="{{ url_for('home') }}#about">About</a></li>
+            <li class="active"><a href="{{ url_for('home') }}#project">Project</a></li> 
+            <li><a href="{{ url_for('home') }}#contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+    
+    <section class="detail-section">
+        <div class="container">
+            <h1>IT Page</h1>
+            <p>Di halaman ini berisi seluruh tugas dari mapel IT, mulai dari Python hingga HTML & CSS.</p>
+            
+            <div class="service-cards-container"> 
+                
+                <div class="service-card inggris" style="height: auto; text-align: left;">
+                    <div class="icon-wrapper"><i class="fas fa-check-circle""></i></div> 
+                    
+                    <h3 class="card-title">Project 1: <br>Python</h3>
+                    
+                    <p class="card-description"><strong>disini adalah video </strong> Penjelasan kasir cerdas.</p>
+                    <p class="card-description">Sistem kasir berbasis Python untuk memproses transaksi secara cepat dan akurat.</p>
+                    
+                    <div class="link-wrapper">
+                        <a href="https://drive.google.com/file/d/1Dl0iM7_GZ9g5B0wOWZBL9Rlih8rN6qHj/view?usp=sharing" target="_blank" class="btn detail-btn">Preview</a>
+                    </div>
+                </div>
+
+                <div class="service-card inggris" style="height: auto; text-align: left;">
+                    <div class="icon-wrapper"><i class="fas fa-check-circle""></i></div> 
+                    
+                    <h3 class="card-title">Project 2: <br> Python</h3>
+                    
+                    <p class="card-description"><strong>Dsini adalah Video</strong> penjelasan APK Data siswa.</p>
+                    <p class="card-description">Aplikasi untuk mengelola data siswa seperti nama, NISN, nilai, dan informasi lainnya.</p>
+                    
+                    <div class="link-wrapper">
+                        <a href="https://drive.google.com/file/d/1PrGTHsCrRJaNDBxsCJ0J7GZXtQS6Txtv/view?usp=sharing" target="_blank" class="btn detail-btn">Preview</a>
+                    </div>
+                </div>
+
+                <div class="service-card inggris" style="height: auto; text-align: left;">
+                    <div class="icon-wrapper"><i class="fas fa-check-circle""></i></div> 
+                    
+                    <h3 class="card-title">Project 3: <br> HTML-CSS</h3>
+                    
+                    <p class="card-description"><strong>Video yang menjelaskan </strong> Landing Page Responsif</p>
+                    <p class="card-description">Landing page responsif dengan konsep modern UI/UX serta fitur dark & light mode.</p>
+                    
+                    <div class="link-wrapper">
+                    <a href="https://drive.google.com/file/d/18fpdPSn2PBC9m-Md3qvFg1wrDaRe_6qc/view?usp=sharing"
+                    target="_blank" class="btn detail-btn">
+                    Preview
+                    </a>
+
+                    <a href="https://alharisabdulloh-cyber.github.io/DevBeats/"
+                    target="_blank" class="btn detail-btn">
+                    Preview GitHub
+                    </a>
+                    </div>
+
+                </div>
+                
+                <div class="service-card inggris" style="height: auto; text-align: left;">
+                    <div class="icon-wrapper"><i class="fas fa-check-circle""></i></div> 
+                    
+                    <h3 class="card-title">Project 4: <br> HTML-CSS</h3>
+                    
+                    <p class="card-description"><strong>Video yang menjelaskan </strong> Buku Tamu</p>
+                    <p class="card-description">Disini kita membuat APK Buku Tamu, yang didsalamnya bisa mendata tamu, dan juga meninggalkan pesan.</p>
+                    
+                    <div class="link-wrapper">
+                        <a href="https://drive.google.com/file/d/1z5gbcmgHWoc2hNnArmt-rGbDQ7qVShaK/view?usp=sharing" target="_blank" class="btn detail-btn">Preview</a>
+                        <a href="https://alhsabdulloh.pythonanywhere.com/" target="_blank" class="btn detail-btn">Preview Web</a>
+                    </div>
+                </div>
+
+                <div class="service-card inggris" style="height: auto; text-align: left;">
+                    <div class="icon-wrapper"><i class="fas fa-check-circle""></i></div> 
+                    
+                    <h3 class="card-title">Project 5: <br> HTML-CSS</h3>
+                    
+                    <p class="card-description"><strong>Video yang menjelaskan </strong> Landing Page Fauxica</p>
+                    <p class="card-description">Landing page responsif menggunakan HTML dan CSS murni.</p>
+                    
+                    <div class="link-wrapper">
+                        <a href="https://drive.google.com/file/d/1LcW_8MdQuWAX8yNP7U_xkn9SkjJg9Lpz/view?usp=sharing" target="_blank" class="btn detail-btn">Preview</a>
+                        <a href="https://alharisabdulloh-cyber.github.io/Fauxica/" target="_blank" class="btn detail-btn">Preview GitHub</a>
+                    </div>
+                </div>
+
+            </div>
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="{{ url_for('home') }}#project" class="btn contact-btn"><i class="fas fa-arrow-left"></i> Kembali ke Portfolio</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact-detail" class="footer-section">
+        <div class="container"> 
+            <header class="service-header">
+                <h2>Contact <span>Me</span></h2> 
+                <p class="description-text">Hubungi saya melalui detail di bawah atau kirimkan pesan langsung melalui formulir ini.</p>
+            </header>
+            
+            <form action="#" method="POST" class="contact-form">
+                <div class="input-group">
+                    <input type="text" placeholder="Name" required>
+                    <textarea placeholder="Message" required></textarea>
+                </div>
+                <button type="submit" class="btn contact-btn">Contact us</button>
+            </form>
+            </div>
+
+            <div class="sci-footer">
+                <a href="https://github.com/alharisabdulloh-cyber" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/abdulloh-al-5651a62a5" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://wa.me/6285866028425" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="footer-bottom-line"></div>
+            <p class="copyright-text">© 2025 Abdulloh. All Rights Reserved.</p>
+        </div>
+    </section>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Detail Projects | Abdulloh</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    
+    <style>
+        .detail-section {
+            padding: 150px 0 80px;
+            min-height: 100vh;
+            color: #fff;
+            background: #1f242d;
+        }
+       
+        .detail-section h1 {
+            font-size: 3em;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #7cf03d; /* Warna hijau */
+        }
+        
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+    <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
+        
+        <a href="{{ url_for('home') }}" class="logo">Portfolio.</a>
+
+        <ul class="nav-links">
+            <li><a href="{{ url_for('home') }}#home">Home</a></li>
+            <li><a href="{{ url_for('home') }}#about">About</a></li>
+            <li class="active"><a href="{{ url_for('home') }}#project">Project</a></li> 
+            <li><a href="{{ url_for('home') }}#contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+    
+    <section class="detail-section">
+        <div class="container">
+            <h1>Other Page</h1>
+            <p>Di halaman ini, Kita akan melihat tugas dari Mapel HSI Akademik, yaitu membuat transkip dan video ceramah.</p>
+            
+            <div class="service-cards-container"> 
+                
+                <div class="service-card inggris" style="height: auto; text-align: left;">
+                    <div class="icon-wrapper"><i class="fas fa-check-circle""></i></div> 
+                    
+                    <h3 class="card-title">Project 1: <br>Aqidah</h3>
+                    
+                    <p class="card-description"><strong>Tentang Iman </strong> Buah dari keimanan</p>
+                    <p class="card-description">Berisi tentang buah dari keimanan kita kepada para nabi dan rosul.</p>
+                    
+                    <div class="link-wrapper">
+                        <a href="https://www.linkedin.com/posts/abdulloh-al-5651a62a5_loading-google-docs-activity-7404770293325553664-4cNe?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEmIcZ0BKlecK8CjXKdsIwzWVmyYPq4_eIs" target="_blank" class="btn detail-btn">Preview</a>
+                    </div>
+                </div>
+
+                <div class="service-card inggris" style="height: auto; text-align: left;">
+                    <div class="icon-wrapper"><i class="fas fa-check-circle""></i></div> 
+                    
+                    <h3 class="card-title">Project 2: <br> Fiqih</h3>
+                    
+                    <p class="card-description"><strong>Thoharoh</strong> Jenis-Jenis Air</p>
+                    <p class="card-description">Disini kita membahas, seputar Jenis Air, Jenis najis, dan masih banyak lagi.</p>
+                    
+                    <div class="link-wrapper">
+                        <a href="https://www.linkedin.com/posts/abdulloh-al-5651a62a5_loading-google-docs-activity-7404770691364847616-GIS5?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEmIcZ0BKlecK8CjXKdsIwzWVmyYPq4_eIs" target="_blank" class="btn detail-btn">Klik untuk melihat</a>
+                    </div>
+                </div>
+
+                <div class="service-card inggris" style="height: auto; text-align: left;">
+                    <div class="icon-wrapper"><i class="fas fa-check-circle""></i></div> 
+                    
+                    <h3 class="card-title">Project 3: <br> Hadits</h3>
+                    
+                    <p class="card-description"><strong>Larangan Bid'ah </strong> dan bahayanya</p>
+                    <p class="card-description"> Berisi tentang Larangan bid'ah, ancamannya, akibatnya, dan masih banyak hal lainnya.</p>
+                    
+                    <div class="link-wrapper">
+                        <a href="hhttps://www.linkedin.com/posts/abdulloh-al-5651a62a5_loading-google-docs-activity-7404770976112046080-Tw0M?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEmIcZ0BKlecK8CjXKdsIwzWVmyYPq4_eIs" target="_blank" class="btn detail-btn">Kode Sumber (GitHub)</a>
+                    </div>
+                </div>
+                
+            </div>
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="{{ url_for('home') }}#project" class="btn contact-btn"><i class="fas fa-arrow-left"></i> Kembali ke Portfolio</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact-detail" class="footer-section">
+        <div class="container"> 
+            <header class="service-header">
+                <h2>Contact <span>Me</span></h2> 
+                <p class="description-text">Hubungi saya melalui detail di bawah atau kirimkan pesan langsung melalui formulir ini.</p>
+            </header>
+            
+            <form action="#" method="POST" class="contact-form">
+                <div class="input-group">
+                    <input type="text" placeholder="Name" required>
+                    <textarea placeholder="Message" required></textarea>
+                </div>
+                <button type="submit" class="btn contact-btn">Contact us</button>
+            </form>
+            </div>
+
+            <div class="sci-footer">
+                <a href="https://github.com/alharisabdulloh-cyber" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/abdulloh-al-5651a62a5" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://wa.me/6285866028425" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="footer-bottom-line"></div>
+            <p class="copyright-text">© 2025 Abdulloh. All Rights Reserved.</p>
+        </div>
+    </section>
+</body>
+</html>                                                 
